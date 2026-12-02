@@ -31,3 +31,5 @@
 **Back-end:** a lógica que roda no servidor: calcula preços, confere estoque, processa pagamentos. Validações importantes precisam acontecer aqui, porque o front-end pode ser alterado pelo usuário.
 
 **Banco de dados:** o lugar que guarda as informações (produtos, preços, estoque, histórico de compras) e responde quando o back-end pergunta.
+
+**Commit:** uma foto do projeto guardada no histórico local.
